@@ -1,0 +1,1 @@
+var e=new URL(`微信图片_20261211185554_14219_43-vu1Ow_ka.jpg`,import.meta.url).href;export{e as default};
